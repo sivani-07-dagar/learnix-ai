@@ -5,4 +5,9 @@ __pycache__/
 *.db
 *.sqlite3
 .streamlit/secrets.toml
-.vscode/
+
+uploads/
+vectors/
+
+*.faiss
+*.pkl
